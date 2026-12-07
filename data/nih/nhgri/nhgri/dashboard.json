@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "node": {
   "name": "National Human Genome Research Institute",
   "abbrev": "NHGRI",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NHGRI; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 7004,
+ "totalAwards": 7012,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1300,11 +1300,11 @@
   },
   {
    "month": "2026-09",
-   "awards": 68,
-   "dollars": 73407629,
+   "awards": 69,
+   "dollars": 73499509,
    "std": 45,
    "cont": 21,
-   "fell": 2,
+   "fell": 3,
    "other": 0
   },
   {
@@ -1318,11 +1318,20 @@
   },
   {
    "month": "2026-11",
-   "awards": 2,
-   "dollars": 324474,
-   "std": 0,
+   "awards": 4,
+   "dollars": 779182,
+   "std": 1,
    "cont": 1,
-   "fell": 1,
+   "fell": 2,
+   "other": 0
+  },
+  {
+   "month": "2026-12",
+   "awards": 5,
+   "dollars": 2758262,
+   "std": 5,
+   "cont": 0,
+   "fell": 0,
    "other": 0
   }
  ],
@@ -1726,10 +1735,10 @@
   {
    "fy": 2026,
    "partial": false,
-   "awards": 490,
-   "dollars": 451367760,
-   "median": 632953,
-   "exTop3Dollars": 422047465,
+   "awards": 491,
+   "dollars": 451459640,
+   "median": 632193,
+   "exTop3Dollars": 422139345,
    "octJul": {
     "awards": 326,
     "dollars": 290080618,
@@ -1762,30 +1771,36 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 2,
-   "dollars": 324474,
-   "median": 162237,
-   "exTop3Dollars": 0,
+   "awards": 9,
+   "dollars": 3537444,
+   "median": 367129,
+   "exTop3Dollars": 1363805,
    "octJul": {
-    "awards": 2,
-    "dollars": 324474,
-    "std": 0,
+    "awards": 9,
+    "dollars": 3537444,
+    "std": 6,
     "cont": 1,
-    "fell": 1,
+    "fell": 2,
     "other": 0
    },
    "top3": [
     {
-     "id": "nih:11664163",
-     "title": "Functional genomics approaches to decode the roles of transcription factor isoforms",
-     "awardee": "UNIVERSITY OF COLORADO DENVER",
-     "amount": 240000
+     "id": "nih:11430210",
+     "title": "High-throughput approaches to map, study and manipulate enhancer-blocking insulators",
+     "awardee": "UNIVERSITY OF CALIFORNIA, SAN FRANCISCO",
+     "amount": 803230
     },
     {
-     "id": "nih:11468986",
-     "title": "Advancing Pharmacogenetics in Montana Through a Landscape Assessment and Implementation",
-     "awardee": "UNIVERSITY OF MONTANA",
-     "amount": 84474
+     "id": "nih:11342934",
+     "title": "Ticker-Tagged Trajectories: Exponential Scaling of iPSC Signaling Landscapes Through CAGE Multi-Omics",
+     "awardee": "BRIGHAM AND WOMEN'S HOSPITAL",
+     "amount": 796770
+    },
+    {
+     "id": "nih:11508422",
+     "title": "Leveraging All of Us genetic data as a control pool for association studies",
+     "awardee": "RESEARCH INST NATIONWIDE CHILDREN'S HOSP",
+     "amount": 573639
     }
    ]
   }
@@ -2860,18 +2875,18 @@
     },
     {
      "d": 356,
-     "awards": 489,
-     "dollars": 451317646
+     "awards": 490,
+     "dollars": 451409526
     },
     {
      "d": 363,
-     "awards": 490,
-     "dollars": 451367760
+     "awards": 491,
+     "dollars": 451459640
     },
     {
      "d": 364,
-     "awards": 490,
-     "dollars": 451367760
+     "awards": 491,
+     "dollars": 451459640
     }
    ]
   },
@@ -2920,14 +2935,19 @@
      "dollars": 324474
     },
     {
-     "d": 60,
-     "awards": 2,
-     "dollars": 324474
+     "d": 62,
+     "awards": 7,
+     "dollars": 1937444
+    },
+    {
+     "d": 67,
+     "awards": 9,
+     "dollars": 3537444
     }
    ]
   }
  ],
- "storeIdCount": 7004,
+ "storeIdCount": 7012,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2941,6 +2961,7 @@
  },
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
  "dataQualityNotes": [
-  "3 stored award record(s) were not returned by the 2026-11-02 full pull and are retained; NIH revises and withdraws notices."
+  "3 stored award record(s) were not returned by the 2026-12-07 full pull and are retained; NIH revises and withdraws notices.",
+  "58 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
  ]
 }
