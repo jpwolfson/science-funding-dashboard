@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "node": {
   "name": "National Center for Advancing Translational Sciences",
   "abbrev": "NCATS",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NCATS; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 4546,
+ "totalAwards": 4557,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1318,9 +1318,18 @@
   },
   {
    "month": "2026-11",
-   "awards": 0,
-   "dollars": 0,
-   "std": 0,
+   "awards": 6,
+   "dollars": 2017684,
+   "std": 2,
+   "cont": 4,
+   "fell": 0,
+   "other": 0
+  },
+  {
+   "month": "2026-12",
+   "awards": 5,
+   "dollars": 7680188,
+   "std": 5,
    "cont": 0,
    "fell": 0,
    "other": 0
@@ -1756,6 +1765,42 @@
      "title": "Institutional Clinical and Translational Science Award",
      "awardee": "UNIVERSITY OF PENNSYLVANIA",
      "amount": 10805594
+    }
+   ]
+  },
+  {
+   "fy": 2027,
+   "partial": true,
+   "awards": 11,
+   "dollars": 9697872,
+   "median": 201396,
+   "exTop3Dollars": 2174793,
+   "octJul": {
+    "awards": 11,
+    "dollars": 9697872,
+    "std": 7,
+    "cont": 4,
+    "fell": 0,
+    "other": 0
+   },
+   "top3": [
+    {
+     "id": "nih:11645320",
+     "title": "ARAX-MGKG2: Advanced Reasoning Agent with Multiomics, Molecular, Genetics, and RTX-KG2 Knowledge Provider Integration for Translational Research",
+     "awardee": "PENNSYLVANIA STATE UNIVERSITY, THE",
+     "amount": 3119216
+    },
+    {
+     "id": "nih:11645805",
+     "title": "DOGSLED: Data, Ontologies, and Graphs Supporting Learning and Enhanced Discovery",
+     "awardee": "UNIV OF NORTH CAROLINA CHAPEL HILL",
+     "amount": 2657460
+    },
+    {
+     "id": "nih:11645402",
+     "title": "DOGSURF: Database Optimized for Graph Search Using Robust Federation",
+     "awardee": "SCRIPPS RESEARCH INSTITUTE, THE",
+     "amount": 1746403
     }
    ]
   }
@@ -2844,9 +2889,65 @@
      "dollars": 719455143
     }
    ]
+  },
+  {
+   "fy": 2027,
+   "partial": true,
+   "points": [
+    {
+     "d": 6,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 13,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 20,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 27,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 34,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 41,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 48,
+     "awards": 1,
+     "dollars": 1079975
+    },
+    {
+     "d": 55,
+     "awards": 4,
+     "dollars": 1791288
+    },
+    {
+     "d": 62,
+     "awards": 11,
+     "dollars": 9697872
+    },
+    {
+     "d": 67,
+     "awards": 11,
+     "dollars": 9697872
+    }
+   ]
   }
  ],
- "storeIdCount": 4546,
+ "storeIdCount": 4557,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2859,5 +2960,7 @@
   "other": "Other awards"
  },
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
- "dataQualityNotes": []
+ "dataQualityNotes": [
+  "22 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
+ ]
 }
