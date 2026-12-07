@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "node": {
   "name": "National Institute on Alcohol Abuse and Alcoholism",
   "abbrev": "NIAAA",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NIAAA; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 13315,
+ "totalAwards": 13321,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1193,7 +1193,7 @@
   {
    "month": "2025-09",
    "awards": 252,
-   "dollars": 138938078,
+   "dollars": 138629308,
    "std": 118,
    "cont": 116,
    "fell": 18,
@@ -1318,11 +1318,20 @@
   },
   {
    "month": "2026-11",
-   "awards": 3,
-   "dollars": 189923,
+   "awards": 7,
+   "dollars": 3589573,
    "std": 1,
-   "cont": 1,
-   "fell": 1,
+   "cont": 3,
+   "fell": 3,
+   "other": 0
+  },
+  {
+   "month": "2026-12",
+   "awards": 2,
+   "dollars": 2257965,
+   "std": 0,
+   "cont": 2,
+   "fell": 0,
    "other": 0
   }
  ],
@@ -1691,9 +1700,9 @@
    "fy": 2025,
    "partial": false,
    "awards": 989,
-   "dollars": 447395783,
-   "median": 385000,
-   "exTop3Dollars": 433851401,
+   "dollars": 447087013,
+   "median": 381681,
+   "exTop3Dollars": 433542631,
    "octJul": {
     "awards": 406,
     "dollars": 162795121,
@@ -1762,36 +1771,36 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 3,
-   "dollars": 189923,
-   "median": 50000,
-   "exTop3Dollars": 0,
+   "awards": 9,
+   "dollars": 5847538,
+   "median": 100038,
+   "exTop3Dollars": 898060,
    "octJul": {
-    "awards": 3,
-    "dollars": 189923,
+    "awards": 9,
+    "dollars": 5847538,
     "std": 1,
-    "cont": 1,
-    "fell": 1,
+    "cont": 5,
+    "fell": 3,
     "other": 0
    },
    "top3": [
     {
-     "id": "nih:11647352",
-     "title": "Characterizing the Microbiome-Gut-Brain Axis in Individuals with Alcohol Use Disorder",
-     "awardee": "ARIZONA STATE UNIVERSITY-TEMPE CAMPUS",
-     "amount": 100038
+     "id": "nih:11518724",
+     "title": "Molecular and Circuit Pathogenesis of Alcohol Use Disorders",
+     "awardee": "UNIV OF NORTH CAROLINA CHAPEL HILL",
+     "amount": 1749131
     },
     {
-     "id": "nih:11640240",
-     "title": "Title: Developing a novel drug for neurobehavioral deficits in FASD",
-     "awardee": "COGTHERA, LLC",
-     "amount": 50000
+     "id": "nih:11472640",
+     "title": "Center on Genetic Determinants of Alcohol Ingestion and Responses to Alcohol",
+     "awardee": "INDIANA UNIVERSITY INDIANAPOLIS",
+     "amount": 1677982
     },
     {
-     "id": "nih:11424178",
-     "title": "Advancing precision medicine through measurement of reward and relief drinking",
-     "awardee": "UNIVERSITY OF NEW MEXICO",
-     "amount": 39885
+     "id": "nih:11519567",
+     "title": "Wake Forest Translational Alcohol Research Center (WF-TARC)",
+     "awardee": "WAKE FOREST UNIVERSITY HEALTH SCIENCES",
+     "amount": 1522365
     }
    ]
   }
@@ -2591,22 +2600,22 @@
     {
      "d": 349,
      "awards": 902,
-     "dollars": 390200144
+     "dollars": 389891374
     },
     {
      "d": 356,
      "awards": 957,
-     "dollars": 427350373
+     "dollars": 427041603
     },
     {
      "d": 363,
      "awards": 989,
-     "dollars": 447395783
+     "dollars": 447087013
     },
     {
      "d": 364,
      "awards": 989,
-     "dollars": 447395783
+     "dollars": 447087013
     }
    ]
   },
@@ -2917,23 +2926,28 @@
     },
     {
      "d": 48,
-     "awards": 2,
-     "dollars": 139923
+     "awards": 5,
+     "dollars": 1790442
     },
     {
      "d": 55,
-     "awards": 2,
-     "dollars": 139923
+     "awards": 5,
+     "dollars": 1790442
     },
     {
-     "d": 60,
-     "awards": 3,
-     "dollars": 189923
+     "d": 62,
+     "awards": 8,
+     "dollars": 4169556
+    },
+    {
+     "d": 67,
+     "awards": 9,
+     "dollars": 5847538
     }
    ]
   }
  ],
- "storeIdCount": 13315,
+ "storeIdCount": 13321,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2947,6 +2961,7 @@
  },
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
  "dataQualityNotes": [
-  "1 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
+  "1 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date.",
+  "116 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
  ]
 }
