@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "node": {
   "name": "National Center for Complementary and Integrative Health",
   "abbrev": "NCCIH",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NCCIH; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 3668,
+ "totalAwards": 3670,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1318,10 +1318,19 @@
   },
   {
    "month": "2026-11",
-   "awards": 2,
-   "dollars": 1279521,
+   "awards": 3,
+   "dollars": 1329635,
    "std": 0,
    "cont": 2,
+   "fell": 1,
+   "other": 0
+  },
+  {
+   "month": "2026-12",
+   "awards": 1,
+   "dollars": 711863,
+   "std": 0,
+   "cont": 1,
    "fell": 0,
    "other": 0
   }
@@ -1762,19 +1771,25 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 2,
-   "dollars": 1279521,
+   "awards": 4,
+   "dollars": 2041498,
    "median": 639760,
-   "exTop3Dollars": 0,
+   "exTop3Dollars": 50114,
    "octJul": {
-    "awards": 2,
-    "dollars": 1279521,
+    "awards": 4,
+    "dollars": 2041498,
     "std": 0,
-    "cont": 2,
-    "fell": 0,
+    "cont": 3,
+    "fell": 1,
     "other": 0
    },
    "top3": [
+    {
+     "id": "nih:11518311",
+     "title": "Biosynthesis and biological mechanism of minor cannabinoids",
+     "awardee": "UNIVERSITY OF CALIFORNIA, SAN DIEGO",
+     "amount": 711863
+    },
     {
      "id": "nih:11518306",
      "title": "Disruption of restorative processes in chronic stress: An integrated cellular approach",
@@ -2920,14 +2935,19 @@
      "dollars": 1279521
     },
     {
-     "d": 60,
-     "awards": 2,
-     "dollars": 1279521
+     "d": 62,
+     "awards": 4,
+     "dollars": 2041498
+    },
+    {
+     "d": 67,
+     "awards": 4,
+     "dollars": 2041498
     }
    ]
   }
  ],
- "storeIdCount": 3668,
+ "storeIdCount": 3670,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2940,5 +2960,7 @@
   "other": "Other awards"
  },
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
- "dataQualityNotes": []
+ "dataQualityNotes": [
+  "38 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
+ ]
 }
