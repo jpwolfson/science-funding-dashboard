@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-08",
  "node": {
   "name": "National Institute of Nursing Research",
   "abbrev": "NINR",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NINR; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 4130,
+ "totalAwards": 4132,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1318,11 +1318,20 @@
   },
   {
    "month": "2026-11",
-   "awards": 1,
-   "dollars": 41586,
+   "awards": 3,
+   "dollars": 813501,
+   "std": 0,
+   "cont": 1,
+   "fell": 2,
+   "other": 0
+  },
+  {
+   "month": "2026-12",
+   "awards": 0,
+   "dollars": 0,
    "std": 0,
    "cont": 0,
-   "fell": 1,
+   "fell": 0,
    "other": 0
   }
  ],
@@ -1762,24 +1771,36 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 1,
-   "dollars": 41586,
+   "awards": 3,
+   "dollars": 813501,
    "median": 41586,
    "exTop3Dollars": 0,
    "octJul": {
-    "awards": 1,
-    "dollars": 41586,
+    "awards": 3,
+    "dollars": 813501,
     "std": 0,
-    "cont": 0,
-    "fell": 1,
+    "cont": 1,
+    "fell": 2,
     "other": 0
    },
    "top3": [
+    {
+     "id": "nih:11488910",
+     "title": "Evaluating Nurse Demands and Resources with Virtual Nursing to Mitigate Burnout",
+     "awardee": "UNIV OF NORTH CAROLINA CHAPEL HILL",
+     "amount": 756125
+    },
     {
      "id": "nih:11456051",
      "title": "The Nerve of Chemo: Unpacking Chemotherapy-Induced Peripheral Neuropathy in Breast Cancer Survivors",
      "awardee": "EMORY UNIVERSITY",
      "amount": 41586
+    },
+    {
+     "id": "nih:11517888",
+     "title": "Health-Related Quality of Life Among Adolescents and Young Adults Living with Chronic Hepatitis B: An Exploration of Family Context and Stigma",
+     "awardee": "JOHNS HOPKINS UNIVERSITY",
+     "amount": 15790
     }
    ]
   }
@@ -2914,14 +2935,19 @@
      "dollars": 41586
     },
     {
-     "d": 60,
-     "awards": 1,
-     "dollars": 41586
+     "d": 62,
+     "awards": 3,
+     "dollars": 813501
+    },
+    {
+     "d": 68,
+     "awards": 3,
+     "dollars": 813501
     }
    ]
   }
  ],
- "storeIdCount": 4130,
+ "storeIdCount": 4132,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2934,5 +2960,8 @@
   "other": "Other awards"
  },
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
- "dataQualityNotes": []
+ "dataQualityNotes": [
+  "1 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date.",
+  "24 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
+ ]
 }
