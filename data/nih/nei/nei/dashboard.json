@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-15",
  "node": {
   "name": "National Eye Institute",
   "abbrev": "NEI",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NEI; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 19829,
+ "totalAwards": 19832,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1282,11 +1282,11 @@
   },
   {
    "month": "2026-07",
-   "awards": 198,
-   "dollars": 96211478,
+   "awards": 199,
+   "dollars": 96245862,
    "std": 55,
    "cont": 132,
-   "fell": 11,
+   "fell": 12,
    "other": 0
   },
   {
@@ -1327,11 +1327,11 @@
   },
   {
    "month": "2026-12",
-   "awards": 2,
-   "dollars": 637676,
+   "awards": 4,
+   "dollars": 1225854,
    "std": 0,
-   "cont": 1,
-   "fell": 1,
+   "cont": 2,
+   "fell": 2,
    "other": 0
   }
  ],
@@ -1735,16 +1735,16 @@
   {
    "fy": 2026,
    "partial": false,
-   "awards": 1476,
-   "dollars": 706206776,
-   "median": 450308,
-   "exTop3Dollars": 675568643,
+   "awards": 1477,
+   "dollars": 706241160,
+   "median": 450252,
+   "exTop3Dollars": 675603027,
    "octJul": {
-    "awards": 1009,
-    "dollars": 462099584,
+    "awards": 1010,
+    "dollars": 462133968,
     "std": 193,
     "cont": 736,
-    "fell": 80,
+    "fell": 81,
     "other": 0
    },
    "top3": [
@@ -1771,16 +1771,16 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 15,
-   "dollars": 4732416,
+   "awards": 17,
+   "dollars": 5320594,
    "median": 385000,
-   "exTop3Dollars": 2868024,
+   "exTop3Dollars": 3456202,
    "octJul": {
-    "awards": 15,
-    "dollars": 4732416,
+    "awards": 17,
+    "dollars": 5320594,
     "std": 0,
-    "cont": 10,
-    "fell": 5,
+    "cont": 11,
+    "fell": 6,
     "other": 0
    },
    "top3": [
@@ -2820,73 +2820,73 @@
     },
     {
      "d": 279,
-     "awards": 837,
-     "dollars": 381240177
+     "awards": 838,
+     "dollars": 381274561
     },
     {
      "d": 286,
-     "awards": 865,
-     "dollars": 392033072
+     "awards": 866,
+     "dollars": 392067456
     },
     {
      "d": 293,
-     "awards": 904,
-     "dollars": 410744409
+     "awards": 905,
+     "dollars": 410778793
     },
     {
      "d": 300,
-     "awards": 991,
-     "dollars": 452106442
+     "awards": 992,
+     "dollars": 452140826
     },
     {
      "d": 307,
-     "awards": 1039,
-     "dollars": 478566517
+     "awards": 1040,
+     "dollars": 478600901
     },
     {
      "d": 314,
-     "awards": 1071,
-     "dollars": 492983414
+     "awards": 1072,
+     "dollars": 493017798
     },
     {
      "d": 321,
-     "awards": 1092,
-     "dollars": 501020230
+     "awards": 1093,
+     "dollars": 501054614
     },
     {
      "d": 328,
-     "awards": 1172,
-     "dollars": 532901639
+     "awards": 1173,
+     "dollars": 532936023
     },
     {
      "d": 335,
-     "awards": 1245,
-     "dollars": 571408974
+     "awards": 1246,
+     "dollars": 571443358
     },
     {
      "d": 342,
-     "awards": 1307,
-     "dollars": 600572927
+     "awards": 1308,
+     "dollars": 600607311
     },
     {
      "d": 349,
-     "awards": 1366,
-     "dollars": 640040816
+     "awards": 1367,
+     "dollars": 640075200
     },
     {
      "d": 356,
-     "awards": 1475,
-     "dollars": 706202807
+     "awards": 1476,
+     "dollars": 706237191
     },
     {
      "d": 363,
-     "awards": 1476,
-     "dollars": 706206776
+     "awards": 1477,
+     "dollars": 706241160
     },
     {
      "d": 364,
-     "awards": 1476,
-     "dollars": 706206776
+     "awards": 1477,
+     "dollars": 706241160
     }
    ]
   },
@@ -2940,14 +2940,19 @@
      "dollars": 4732416
     },
     {
-     "d": 67,
-     "awards": 15,
-     "dollars": 4732416
+     "d": 69,
+     "awards": 17,
+     "dollars": 5320594
+    },
+    {
+     "d": 75,
+     "awards": 17,
+     "dollars": 5320594
     }
    ]
   }
  ],
- "storeIdCount": 19829,
+ "storeIdCount": 19832,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2962,7 +2967,6 @@
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
  "dataQualityNotes": [
   "1 stored award record(s) were not returned by the 2026-12-07 full pull and are retained; NIH revises and withdraws notices.",
-  "4 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date.",
-  "204 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
+  "1 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
  ]
 }
