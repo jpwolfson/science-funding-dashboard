@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-15",
  "node": {
   "name": "Office of the NIH Director",
   "abbrev": "OD",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC OD; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 9027,
+ "totalAwards": 9028,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1327,10 +1327,10 @@
   },
   {
    "month": "2026-12",
-   "awards": 0,
-   "dollars": 0,
+   "awards": 1,
+   "dollars": 624038,
    "std": 0,
-   "cont": 0,
+   "cont": 1,
    "fell": 0,
    "other": 0
   }
@@ -1765,6 +1765,30 @@
      "title": "Partnering for Precision Medicine: A Collaborative Services Center for the All of Us Program",
      "awardee": "NATIONAL OPINION RESEARCH CENTER",
      "amount": 56578999
+    }
+   ]
+  },
+  {
+   "fy": 2027,
+   "partial": true,
+   "awards": 1,
+   "dollars": 624038,
+   "median": 624038,
+   "exTop3Dollars": 0,
+   "octJul": {
+    "awards": 1,
+    "dollars": 624038,
+    "std": 0,
+    "cont": 1,
+    "fell": 0,
+    "other": 0
+   },
+   "top3": [
+    {
+     "id": "nih:11474241",
+     "title": "Comparative Medical Science Training Program",
+     "awardee": "UNIVERSITY OF CALIFORNIA AT DAVIS",
+     "amount": 624038
     }
    ]
   }
@@ -2853,9 +2877,70 @@
      "dollars": 2562612360
     }
    ]
+  },
+  {
+   "fy": 2027,
+   "partial": true,
+   "points": [
+    {
+     "d": 6,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 13,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 20,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 27,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 34,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 41,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 48,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 55,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 62,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 69,
+     "awards": 0,
+     "dollars": 0
+    },
+    {
+     "d": 75,
+     "awards": 1,
+     "dollars": 624038
+    }
+   ]
   }
  ],
- "storeIdCount": 9027,
+ "storeIdCount": 9028,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2869,8 +2954,6 @@
  },
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
  "dataQualityNotes": [
-  "102 stored award record(s) were not returned by the 2026-12-08 full pull and are retained; NIH revises and withdraws notices.",
-  "1 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date.",
-  "100 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
+  "102 stored award record(s) were not returned by the 2026-12-08 full pull and are retained; NIH revises and withdraws notices."
  ]
 }
