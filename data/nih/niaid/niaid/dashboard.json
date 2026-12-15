@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-15",
  "node": {
   "name": "National Institute of Allergy and Infectious Diseases",
   "abbrev": "NIAID",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NIAID; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 80225,
+ "totalAwards": 80365,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1292,7 +1292,7 @@
   {
    "month": "2026-08",
    "awards": 1177,
-   "dollars": 651927826,
+   "dollars": 651923012,
    "std": 555,
    "cont": 438,
    "fell": 182,
@@ -1318,20 +1318,20 @@
   },
   {
    "month": "2026-11",
-   "awards": 238,
-   "dollars": 162185631,
+   "awards": 240,
+   "dollars": 162279920,
    "std": 38,
    "cont": 178,
-   "fell": 22,
+   "fell": 24,
    "other": 0
   },
   {
    "month": "2026-12",
-   "awards": 114,
-   "dollars": 89729629,
-   "std": 46,
-   "cont": 64,
-   "fell": 4,
+   "awards": 252,
+   "dollars": 210026711,
+   "std": 131,
+   "cont": 114,
+   "fell": 7,
    "other": 0
   }
  ],
@@ -1736,9 +1736,9 @@
    "fy": 2026,
    "partial": false,
    "awards": 6882,
-   "dollars": 4722535808,
+   "dollars": 4722530994,
    "median": 479463,
-   "exTop3Dollars": 4615147018,
+   "exTop3Dollars": 4615142204,
    "octJul": {
     "awards": 5193,
     "dollars": 3684621952,
@@ -1771,16 +1771,16 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 352,
-   "dollars": 251915260,
-   "median": 597382,
-   "exTop3Dollars": 219351778,
+   "awards": 492,
+   "dollars": 372306631,
+   "median": 574178,
+   "exTop3Dollars": 320152255,
    "octJul": {
-    "awards": 352,
-    "dollars": 251915260,
-    "std": 84,
-    "cont": 242,
-    "fell": 26,
+    "awards": 492,
+    "dollars": 372306631,
+    "std": 169,
+    "cont": 292,
+    "fell": 31,
     "other": 0
    },
    "top3": [
@@ -1791,16 +1791,16 @@
      "amount": 18239444
     },
     {
-     "id": "nih:11468685",
-     "title": "Statistical and Data Management Center (SDMC), Advancing Clinical Therapeutics Globally for HIV/AIDS and Other Infections (ACTG)",
-     "awardee": "HARVARD UNIVERSITY D/B/A HARVARD SCHOOL OF PUBLIC HEALTH",
-     "amount": 10122769
+     "id": "nih:11474613",
+     "title": "Leadership and Operations Center (LOC), AIDS Clinical Trials Group",
+     "awardee": "UNIV OF NORTH CAROLINA CHAPEL HILL",
+     "amount": 17368198
     },
     {
-     "id": "nih:11467733",
-     "title": "AIDS Clinical Trial Group Laboratory Center",
-     "awardee": "UNIVERSITY OF CALIFORNIA LOS ANGELES",
-     "amount": 4201269
+     "id": "nih:11471831",
+     "title": "SDMC: HIV Prevention Trials Network",
+     "awardee": "FRED HUTCHINSON CANCER CENTER",
+     "amount": 16546734
     }
    ]
   }
@@ -2856,37 +2856,37 @@
     {
      "d": 328,
      "awards": 6186,
-     "dollars": 4240222001
+     "dollars": 4240217187
     },
     {
      "d": 335,
      "awards": 6420,
-     "dollars": 4362947823
+     "dollars": 4362943009
     },
     {
      "d": 342,
      "awards": 6556,
-     "dollars": 4429803764
+     "dollars": 4429798950
     },
     {
      "d": 349,
      "awards": 6674,
-     "dollars": 4527424297
+     "dollars": 4527419483
     },
     {
      "d": 356,
      "awards": 6868,
-     "dollars": 4698294579
+     "dollars": 4698289765
     },
     {
      "d": 363,
      "awards": 6879,
-     "dollars": 4719234086
+     "dollars": 4719229272
     },
     {
      "d": 364,
      "awards": 6882,
-     "dollars": 4722535808
+     "dollars": 4722530994
     }
    ]
   },
@@ -2931,23 +2931,28 @@
     },
     {
      "d": 55,
-     "awards": 164,
-     "dollars": 112919974
+     "awards": 165,
+     "dollars": 112964149
     },
     {
      "d": 62,
-     "awards": 278,
-     "dollars": 190154192
+     "awards": 280,
+     "dollars": 190248481
     },
     {
-     "d": 67,
-     "awards": 352,
-     "dollars": 251915260
+     "d": 69,
+     "awards": 417,
+     "dollars": 280703507
+    },
+    {
+     "d": 75,
+     "awards": 492,
+     "dollars": 372306631
     }
    ]
   }
  ],
- "storeIdCount": 80225,
+ "storeIdCount": 80365,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2962,7 +2967,7 @@
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
  "dataQualityNotes": [
   "6 stored award record(s) were not returned by the 2026-12-07 full pull and are retained; NIH revises and withdraws notices.",
-  "9 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date.",
-  "702 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
+  "3 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date.",
+  "1 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
  ]
 }
