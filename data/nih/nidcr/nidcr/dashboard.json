@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-15",
  "node": {
   "name": "National Institute of Dental and Craniofacial Research",
   "abbrev": "NIDCR",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NIDCR; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 11059,
+ "totalAwards": 11064,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1292,7 +1292,7 @@
   {
    "month": "2026-08",
    "awards": 175,
-   "dollars": 76016967,
+   "dollars": 75031627,
    "std": 60,
    "cont": 90,
    "fell": 25,
@@ -1327,10 +1327,10 @@
   },
   {
    "month": "2026-12",
-   "awards": 6,
-   "dollars": 2159919,
-   "std": 2,
-   "cont": 3,
+   "awards": 11,
+   "dollars": 3739395,
+   "std": 4,
+   "cont": 6,
    "fell": 1,
    "other": 0
   }
@@ -1736,9 +1736,9 @@
    "fy": 2026,
    "partial": false,
    "awards": 889,
-   "dollars": 416474844,
-   "median": 447817,
-   "exTop3Dollars": 407206927,
+   "dollars": 415489504,
+   "median": 447443,
+   "exTop3Dollars": 406221587,
    "octJul": {
     "awards": 591,
     "dollars": 277805945,
@@ -1771,15 +1771,15 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 11,
-   "dollars": 3119271,
-   "median": 247668,
-   "exTop3Dollars": 1349051,
+   "awards": 16,
+   "dollars": 4698747,
+   "median": 311871,
+   "exTop3Dollars": 2864684,
    "octJul": {
-    "awards": 11,
-    "dollars": 3119271,
-    "std": 2,
-    "cont": 4,
+    "awards": 16,
+    "dollars": 4698747,
+    "std": 4,
+    "cont": 7,
     "fell": 5,
     "other": 0
    },
@@ -1797,10 +1797,10 @@
      "amount": 590262
     },
     {
-     "id": "nih:11495566",
-     "title": "Targeting Fusobacterium with phages to modulate pathogenic oral bacterial communities",
-     "awardee": "CASE WESTERN RESERVE UNIVERSITY",
-     "amount": 458475
+     "id": "nih:11500246",
+     "title": "Illuminating the Dark Matter of the Oral Microbiome: Reverse Genomics-Guided Cultivation of Patescibacteria",
+     "awardee": "ADA FORSYTH INSTITUTE, INC.",
+     "amount": 522318
     }
    ]
   }
@@ -2856,37 +2856,37 @@
     {
      "d": 328,
      "awards": 750,
-     "dollars": 348582194
+     "dollars": 347596854
     },
     {
      "d": 335,
      "awards": 783,
-     "dollars": 361357533
+     "dollars": 360372193
     },
     {
      "d": 342,
      "awards": 827,
-     "dollars": 382294550
+     "dollars": 381309210
     },
     {
      "d": 349,
      "awards": 844,
-     "dollars": 388095314
+     "dollars": 387109974
     },
     {
      "d": 356,
      "awards": 886,
-     "dollars": 414175490
+     "dollars": 413190150
     },
     {
      "d": 363,
      "awards": 889,
-     "dollars": 416474844
+     "dollars": 415489504
     },
     {
      "d": 364,
      "awards": 889,
-     "dollars": 416474844
+     "dollars": 415489504
     }
    ]
   },
@@ -2940,14 +2940,19 @@
      "dollars": 1850952
     },
     {
-     "d": 67,
-     "awards": 11,
-     "dollars": 3119271
+     "d": 69,
+     "awards": 13,
+     "dollars": 3610026
+    },
+    {
+     "d": 75,
+     "awards": 16,
+     "dollars": 4698747
     }
    ]
   }
  ],
- "storeIdCount": 11059,
+ "storeIdCount": 11064,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2961,6 +2966,7 @@
  },
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
  "dataQualityNotes": [
-  "158 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
+  "1 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date.",
+  "1 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
  ]
 }
