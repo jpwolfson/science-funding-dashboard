@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-15",
  "node": {
   "name": "National Institute on Minority Health and Health Disparities",
   "abbrev": "NIMHD",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NIMHD; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 6373,
+ "totalAwards": 6387,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1327,10 +1327,10 @@
   },
   {
    "month": "2026-12",
-   "awards": 17,
-   "dollars": 11551912,
-   "std": 13,
-   "cont": 4,
+   "awards": 31,
+   "dollars": 18061300,
+   "std": 21,
+   "cont": 10,
    "fell": 0,
    "other": 0
   }
@@ -1771,15 +1771,15 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 49,
-   "dollars": 29945481,
-   "median": 656318,
-   "exTop3Dollars": 25573731,
+   "awards": 63,
+   "dollars": 36454869,
+   "median": 645067,
+   "exTop3Dollars": 32083119,
    "octJul": {
-    "awards": 49,
-    "dollars": 29945481,
-    "std": 22,
-    "cont": 26,
+    "awards": 63,
+    "dollars": 36454869,
+    "std": 30,
+    "cont": 32,
     "fell": 1,
     "other": 0
    },
@@ -2940,14 +2940,19 @@
      "dollars": 29945481
     },
     {
-     "d": 67,
-     "awards": 49,
-     "dollars": 29945481
+     "d": 69,
+     "awards": 55,
+     "dollars": 32937743
+    },
+    {
+     "d": 75,
+     "awards": 63,
+     "dollars": 36454869
     }
    ]
   }
  ],
- "storeIdCount": 6373,
+ "storeIdCount": 6387,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2961,7 +2966,6 @@
  },
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
  "dataQualityNotes": [
-  "3 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date.",
-  "90 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
+  "1 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
  ]
 }
