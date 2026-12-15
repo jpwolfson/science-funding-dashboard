@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-15",
  "node": {
   "name": "National Library of Medicine",
   "abbrev": "NLM",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NLM; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 2413,
+ "totalAwards": 2415,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1327,10 +1327,10 @@
   },
   {
    "month": "2026-12",
-   "awards": 0,
-   "dollars": 0,
+   "awards": 2,
+   "dollars": 671164,
    "std": 0,
-   "cont": 0,
+   "cont": 2,
    "fell": 0,
    "other": 0
   }
@@ -1771,19 +1771,25 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 2,
-   "dollars": 348520,
-   "median": 174260,
-   "exTop3Dollars": 0,
+   "awards": 4,
+   "dollars": 1019684,
+   "median": 206635,
+   "exTop3Dollars": 20000,
    "octJul": {
-    "awards": 2,
-    "dollars": 348520,
+    "awards": 4,
+    "dollars": 1019684,
     "std": 0,
-    "cont": 2,
+    "cont": 4,
     "fell": 0,
     "other": 0
    },
    "top3": [
+    {
+     "id": "nih:11468873",
+     "title": "Developing a dynamic modeling framework for surveillance, prediction, and real-time resource allocation to improve health outcomes during infectious disease outbreaks",
+     "awardee": "CLEMSON UNIVERSITY",
+     "amount": 586414
+    },
     {
      "id": "nih:11457829",
      "title": "Generative AI for retrosynthesis libraries",
@@ -1791,10 +1797,10 @@
      "amount": 328520
     },
     {
-     "id": "nih:11457827",
-     "title": "Pacific Symposium on Biocomputing",
-     "awardee": "STANFORD UNIVERSITY",
-     "amount": 20000
+     "id": "nih:11644524",
+     "title": "A Scalable, Open-Source Generative LLM Tool for Automated Classification of Diagnostic Errors",
+     "awardee": "WEILL MEDICAL COLL OF CORNELL UNIV",
+     "amount": 84750
     }
    ]
   }
@@ -2934,14 +2940,19 @@
      "dollars": 348520
     },
     {
-     "d": 68,
-     "awards": 2,
-     "dollars": 348520
+     "d": 69,
+     "awards": 4,
+     "dollars": 1019684
+    },
+    {
+     "d": 75,
+     "awards": 4,
+     "dollars": 1019684
     }
    ]
   }
  ],
- "storeIdCount": 2413,
+ "storeIdCount": 2415,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2955,7 +2966,6 @@
  },
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
  "dataQualityNotes": [
-  "2 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date.",
-  "28 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
+  "1 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
  ]
 }
