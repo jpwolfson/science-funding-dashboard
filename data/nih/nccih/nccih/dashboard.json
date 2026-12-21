@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-21",
  "node": {
   "name": "National Center for Complementary and Integrative Health",
   "abbrev": "NCCIH",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NCCIH; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 3670,
+ "totalAwards": 3675,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1327,10 +1327,10 @@
   },
   {
    "month": "2026-12",
-   "awards": 1,
-   "dollars": 711863,
+   "awards": 6,
+   "dollars": 3217193,
    "std": 0,
-   "cont": 1,
+   "cont": 6,
    "fell": 0,
    "other": 0
   }
@@ -1771,19 +1771,25 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 4,
-   "dollars": 2041498,
-   "median": 639760,
-   "exTop3Dollars": 50114,
+   "awards": 9,
+   "dollars": 4546828,
+   "median": 654007,
+   "exTop3Dollars": 2434988,
    "octJul": {
-    "awards": 4,
-    "dollars": 2041498,
+    "awards": 9,
+    "dollars": 4546828,
     "std": 0,
-    "cont": 3,
+    "cont": 8,
     "fell": 1,
     "other": 0
    },
    "top3": [
+    {
+     "id": "nih:11513270",
+     "title": "Changing Mindsets to Improve Whole Patient Health: A Randomized Controlled Trial of a Novel mHealth Intervention for People Diagnosed with Cancer",
+     "awardee": "STANFORD UNIVERSITY",
+     "amount": 723491
+    },
     {
      "id": "nih:11518311",
      "title": "Biosynthesis and biological mechanism of minor cannabinoids",
@@ -1795,12 +1801,6 @@
      "title": "Disruption of restorative processes in chronic stress: An integrated cellular approach",
      "awardee": "UNIVERSITY OF WISCONSIN-MADISON",
      "amount": 676486
-    },
-    {
-     "id": "nih:11513240",
-     "title": "Cocoa Flavanols for Migraine: A Pilot Study",
-     "awardee": "BRIGHAM AND WOMEN'S HOSPITAL",
-     "amount": 603035
     }
    ]
   }
@@ -2945,14 +2945,19 @@
      "dollars": 2041498
     },
     {
-     "d": 75,
-     "awards": 4,
-     "dollars": 2041498
+     "d": 76,
+     "awards": 9,
+     "dollars": 4546828
+    },
+    {
+     "d": 81,
+     "awards": 9,
+     "dollars": 4546828
     }
    ]
   }
  ],
- "storeIdCount": 3670,
+ "storeIdCount": 3675,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
