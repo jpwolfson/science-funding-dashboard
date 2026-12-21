@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-21",
  "node": {
   "name": "National Institute of Biomedical Imaging and Bioengineering",
   "abbrev": "NIBIB",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NIBIB; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 11048,
+ "totalAwards": 11049,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1292,7 +1292,7 @@
   {
    "month": "2026-08",
    "awards": 236,
-   "dollars": 123272645,
+   "dollars": 123238553,
    "std": 140,
    "cont": 90,
    "fell": 6,
@@ -1327,10 +1327,10 @@
   },
   {
    "month": "2026-12",
-   "awards": 6,
-   "dollars": 2706989,
+   "awards": 7,
+   "dollars": 2706990,
    "std": 0,
-   "cont": 5,
+   "cont": 6,
    "fell": 1,
    "other": 0
   }
@@ -1736,9 +1736,9 @@
    "fy": 2026,
    "partial": false,
    "awards": 863,
-   "dollars": 417918522,
+   "dollars": 417884430,
    "median": 416311,
-   "exTop3Dollars": 400740743,
+   "exTop3Dollars": 400706651,
    "octJul": {
     "awards": 553,
     "dollars": 235916843,
@@ -1771,15 +1771,15 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 13,
-   "dollars": 6167041,
-   "median": 569662,
-   "exTop3Dollars": 4176427,
+   "awards": 14,
+   "dollars": 6167042,
+   "median": 566275,
+   "exTop3Dollars": 4176428,
    "octJul": {
-    "awards": 13,
-    "dollars": 6167041,
+    "awards": 14,
+    "dollars": 6167042,
     "std": 0,
-    "cont": 12,
+    "cont": 13,
     "fell": 1,
     "other": 0
    },
@@ -2851,42 +2851,42 @@
     {
      "d": 321,
      "awards": 687,
-     "dollars": 302490560
+     "dollars": 302456468
     },
     {
      "d": 328,
      "awards": 759,
-     "dollars": 341260920
+     "dollars": 341226828
     },
     {
      "d": 335,
      "awards": 799,
-     "dollars": 364105506
+     "dollars": 364071414
     },
     {
      "d": 342,
      "awards": 841,
-     "dollars": 389804154
+     "dollars": 389770062
     },
     {
      "d": 349,
      "awards": 860,
-     "dollars": 416479704
+     "dollars": 416445612
     },
     {
      "d": 356,
      "awards": 863,
-     "dollars": 417918522
+     "dollars": 417884430
     },
     {
      "d": 363,
      "awards": 863,
-     "dollars": 417918522
+     "dollars": 417884430
     },
     {
      "d": 364,
      "awards": 863,
-     "dollars": 417918522
+     "dollars": 417884430
     }
    ]
   },
@@ -2945,14 +2945,19 @@
      "dollars": 6167041
     },
     {
-     "d": 75,
-     "awards": 13,
-     "dollars": 6167041
+     "d": 76,
+     "awards": 14,
+     "dollars": 6167042
+    },
+    {
+     "d": 81,
+     "awards": 14,
+     "dollars": 6167042
     }
    ]
   }
  ],
- "storeIdCount": 11048,
+ "storeIdCount": 11049,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2966,6 +2971,7 @@
  },
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
  "dataQualityNotes": [
+  "1 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date.",
   "1 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
  ]
 }
