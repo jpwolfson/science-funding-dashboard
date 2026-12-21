@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-21",
  "node": {
   "name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
   "abbrev": "NICHD",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NICHD; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 34889,
+ "totalAwards": 34896,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1300,11 +1300,11 @@
   },
   {
    "month": "2026-09",
-   "awards": 422,
-   "dollars": 243562687,
+   "awards": 423,
+   "dollars": 243612801,
    "std": 309,
    "cont": 88,
-   "fell": 25,
+   "fell": 26,
    "other": 0
   },
   {
@@ -1327,11 +1327,11 @@
   },
   {
    "month": "2026-12",
-   "awards": 24,
-   "dollars": 8953392,
+   "awards": 30,
+   "dollars": 10250755,
    "std": 1,
-   "cont": 18,
-   "fell": 5,
+   "cont": 21,
+   "fell": 8,
    "other": 0
   }
  ],
@@ -1735,10 +1735,10 @@
   {
    "fy": 2026,
    "partial": false,
-   "awards": 2935,
-   "dollars": 1493528471,
+   "awards": 2936,
+   "dollars": 1493578585,
    "median": 440000,
-   "exTop3Dollars": 1464057607,
+   "exTop3Dollars": 1464107721,
    "octJul": {
     "awards": 1901,
     "dollars": 907614333,
@@ -1771,16 +1771,16 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 62,
-   "dollars": 22287897,
-   "median": 436479,
-   "exTop3Dollars": 20265536,
+   "awards": 68,
+   "dollars": 23585260,
+   "median": 406068,
+   "exTop3Dollars": 21562899,
    "octJul": {
-    "awards": 62,
-    "dollars": 22287897,
+    "awards": 68,
+    "dollars": 23585260,
     "std": 1,
-    "cont": 48,
-    "fell": 13,
+    "cont": 51,
+    "fell": 16,
     "other": 0
    },
    "top3": [
@@ -2880,13 +2880,13 @@
     },
     {
      "d": 363,
-     "awards": 2935,
-     "dollars": 1493528471
+     "awards": 2936,
+     "dollars": 1493578585
     },
     {
      "d": 364,
-     "awards": 2935,
-     "dollars": 1493528471
+     "awards": 2936,
+     "dollars": 1493578585
     }
    ]
   },
@@ -2945,14 +2945,19 @@
      "dollars": 17958946
     },
     {
-     "d": 75,
-     "awards": 62,
-     "dollars": 22287897
+     "d": 76,
+     "awards": 65,
+     "dollars": 22578066
+    },
+    {
+     "d": 81,
+     "awards": 68,
+     "dollars": 23585260
     }
    ]
   }
  ],
- "storeIdCount": 34889,
+ "storeIdCount": 34896,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2967,7 +2972,6 @@
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
  "dataQualityNotes": [
   "10 stored award record(s) were not returned by the 2026-12-07 full pull and are retained; NIH revises and withdraws notices.",
-  "2 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date.",
-  "8 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
+  "9 award record(s) carry a NIH-reported award notice date outside their own declared fiscal year; retained and dated by the source's current notice date."
  ]
 }
