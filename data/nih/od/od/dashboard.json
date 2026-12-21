@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-21",
  "node": {
   "name": "Office of the NIH Director",
   "abbrev": "OD",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC OD; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 9028,
+ "totalAwards": 9029,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1327,10 +1327,10 @@
   },
   {
    "month": "2026-12",
-   "awards": 1,
-   "dollars": 624038,
+   "awards": 2,
+   "dollars": 1420519,
    "std": 0,
-   "cont": 1,
+   "cont": 2,
    "fell": 0,
    "other": 0
   }
@@ -1771,19 +1771,25 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 1,
-   "dollars": 624038,
-   "median": 624038,
+   "awards": 2,
+   "dollars": 1420519,
+   "median": 710259,
    "exTop3Dollars": 0,
    "octJul": {
-    "awards": 1,
-    "dollars": 624038,
+    "awards": 2,
+    "dollars": 1420519,
     "std": 0,
-    "cont": 1,
+    "cont": 2,
     "fell": 0,
     "other": 0
    },
    "top3": [
+    {
+     "id": "nih:11467682",
+     "title": "BCM/RICE GENOME EDITING TESTING CENTER",
+     "awardee": "BAYLOR COLLEGE OF MEDICINE",
+     "amount": 796481
+    },
     {
      "id": "nih:11474241",
      "title": "Comparative Medical Science Training Program",
@@ -2933,14 +2939,19 @@
      "dollars": 0
     },
     {
-     "d": 75,
+     "d": 76,
      "awards": 1,
      "dollars": 624038
+    },
+    {
+     "d": 81,
+     "awards": 2,
+     "dollars": 1420519
     }
    ]
   }
  ],
- "storeIdCount": 9028,
+ "storeIdCount": 9029,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
