@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-21",
  "node": {
   "name": "National Human Genome Research Institute",
   "abbrev": "NHGRI",
@@ -8,7 +8,7 @@
  },
  "source": "https://api.reporter.nih.gov/v2/projects/search (NIH RePORTER v2), administering IC NHGRI; one application record per fiscal year; intramural projects excluded; dated by award notice, then budget/project start when unavailable",
  "warnings": [],
- "totalAwards": 7018,
+ "totalAwards": 7038,
  "currentFY": 2027,
  "monthly": [
   {
@@ -1283,7 +1283,7 @@
   {
    "month": "2026-07",
    "awards": 87,
-   "dollars": 70637698,
+   "dollars": 70641604,
    "std": 25,
    "cont": 60,
    "fell": 2,
@@ -1327,11 +1327,11 @@
   },
   {
    "month": "2026-12",
-   "awards": 11,
-   "dollars": 6093341,
-   "std": 11,
+   "awards": 31,
+   "dollars": 17388148,
+   "std": 30,
    "cont": 0,
-   "fell": 0,
+   "fell": 1,
    "other": 0
   }
  ],
@@ -1736,12 +1736,12 @@
    "fy": 2026,
    "partial": false,
    "awards": 491,
-   "dollars": 451459640,
+   "dollars": 451463546,
    "median": 632193,
-   "exTop3Dollars": 422139345,
+   "exTop3Dollars": 422143251,
    "octJul": {
     "awards": 326,
-    "dollars": 290080618,
+    "dollars": 290084524,
     "std": 102,
     "cont": 213,
     "fell": 10,
@@ -1771,19 +1771,25 @@
   {
    "fy": 2027,
    "partial": true,
-   "awards": 15,
-   "dollars": 6872523,
+   "awards": 35,
+   "dollars": 18167330,
    "median": 462000,
-   "exTop3Dollars": 4437633,
+   "exTop3Dollars": 13872815,
    "octJul": {
-    "awards": 15,
-    "dollars": 6872523,
-    "std": 12,
+    "awards": 35,
+    "dollars": 18167330,
+    "std": 31,
     "cont": 1,
-    "fell": 2,
+    "fell": 3,
     "other": 0
    },
    "top3": [
+    {
+     "id": "nih:11359852",
+     "title": "Functional landscape of transcription factor isoforms",
+     "awardee": "BRIGHAM AND WOMEN'S HOSPITAL",
+     "amount": 2656395
+    },
     {
      "id": "nih:11449900",
      "title": "The Genome Aggregation Database Long-Read Project (gnomAD-LR)",
@@ -1795,12 +1801,6 @@
      "title": "High-throughput approaches to map, study and manipulate enhancer-blocking insulators",
      "awardee": "UNIVERSITY OF CALIFORNIA, SAN FRANCISCO",
      "amount": 803230
-    },
-    {
-     "id": "nih:11342934",
-     "title": "Ticker-Tagged Trajectories: Exponential Scaling of iPSC Signaling Landscapes Through CAGE Multi-Omics",
-     "awardee": "BRIGHAM AND WOMEN'S HOSPITAL",
-     "amount": 796770
     }
    ]
   }
@@ -2841,52 +2841,52 @@
     {
      "d": 307,
      "awards": 343,
-     "dollars": 308993640
+     "dollars": 308997546
     },
     {
      "d": 314,
      "awards": 365,
-     "dollars": 326789369
+     "dollars": 326793275
     },
     {
      "d": 321,
      "awards": 395,
-     "dollars": 350994774
+     "dollars": 350998680
     },
     {
      "d": 328,
      "awards": 409,
-     "dollars": 359229364
+     "dollars": 359233270
     },
     {
      "d": 335,
      "awards": 430,
-     "dollars": 385294088
+     "dollars": 385297994
     },
     {
      "d": 342,
      "awards": 458,
-     "dollars": 406334752
+     "dollars": 406338658
     },
     {
      "d": 349,
      "awards": 467,
-     "dollars": 417265112
+     "dollars": 417269018
     },
     {
      "d": 356,
      "awards": 490,
-     "dollars": 451409526
+     "dollars": 451413432
     },
     {
      "d": 363,
      "awards": 491,
-     "dollars": 451459640
+     "dollars": 451463546
     },
     {
      "d": 364,
      "awards": 491,
-     "dollars": 451459640
+     "dollars": 451463546
     }
    ]
   },
@@ -2936,23 +2936,28 @@
     },
     {
      "d": 62,
-     "awards": 7,
-     "dollars": 1937444
+     "awards": 8,
+     "dollars": 1978784
     },
     {
      "d": 69,
-     "awards": 10,
-     "dollars": 4052314
+     "awards": 11,
+     "dollars": 4093654
     },
     {
-     "d": 75,
-     "awards": 15,
-     "dollars": 6872523
+     "d": 76,
+     "awards": 35,
+     "dollars": 18167330
+    },
+    {
+     "d": 81,
+     "awards": 35,
+     "dollars": 18167330
     }
    ]
   }
  ],
- "storeIdCount": 7018,
+ "storeIdCount": 7038,
  "children": [],
  "provider": "nih",
  "dataComplete": true,
@@ -2966,6 +2971,7 @@
  },
  "methodologyNote": "counts as of the pull date; NIH revises award notice dates and amounts.",
  "dataQualityNotes": [
-  "3 stored award record(s) were not returned by the 2026-12-07 full pull and are retained; NIH revises and withdraws notices."
+  "3 stored award record(s) were not returned by the 2026-12-07 full pull and are retained; NIH revises and withdraws notices.",
+  "1 award record(s) had their amount, title, or type revised by NIH since the previous pull; figures reflect the source as of the pull date."
  ]
 }
